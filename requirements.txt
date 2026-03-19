@@ -1,0 +1,9 @@
+tensorflow
+keras
+numpy
+pandas
+matplotlib
+tqdm
+pillow
+opencv-python
+flask
